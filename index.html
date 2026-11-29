@@ -208,9 +208,7 @@ a{color:var(--isabella-accent);text-underline-offset:.18em;text-decoration-thick
   .hero{display:flex;flex-direction:column;justify-content:flex-end;min-height:calc(100svh - 64px - 124px);padding:0 0 22px;background:var(--isabella-forest);overflow:hidden}
   .hero-grid{display:block}
   .hero .arco{position:absolute;inset:0;width:100%;height:100%;max-width:none;margin:0;aspect-ratio:auto}
-  .hero .arco{background:var(--isabella-forest)}
-  .hero .arco::before{content:"";position:absolute;inset:-30px;background:url(fotos/isabella-calma-inteira.jpg) 50% 0/cover;filter:blur(22px) brightness(.85)}
-  .hero .arco img{position:relative;display:block;width:80%;margin:-4px auto 0;border-radius:0;box-shadow:none;height:auto;aspect-ratio:auto;animation:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
+  .hero .arco img{border-radius:0;box-shadow:none;height:auto;aspect-ratio:auto;object-position:50% 0;animation:none}
   .hero .arco::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,58,48,0) 40%,rgba(23,58,48,.5) 100%)}
   .hero .txt::before{content:"";position:absolute;z-index:-1;left:-20px;right:-20px;top:-96px;bottom:-22px;background:linear-gradient(180deg,rgba(23,58,48,0) 0,rgba(23,58,48,.88) 84px,var(--isabella-forest) 140px)}
   .hero .selo{display:none}
@@ -476,7 +474,7 @@ section.sec:not(.final)::after{content:"";position:absolute;top:44px;left:calc(v
       </div>
     </div>
     <figure class="arco">
-      <img src="fotos/isabella-calma-inteira.jpg" alt="Dra. Isabella Graça Câmara, de cabelo ondulado castanho-claro e jaleco branco, sorrindo de leve" width="800" height="1068" fetchpriority="high">
+      <picture><source media="(max-width:879px)" srcset="fotos/isabella-ia-corredor.jpg" width="928" height="1152"><img src="fotos/isabella-calma-inteira.jpg" alt="Dra. Isabella Graça Câmara, de cabelo ondulado castanho-claro e jaleco branco, sorrindo de leve" width="800" height="1068" fetchpriority="high"></picture>
       <span class="selo" aria-hidden="true"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50.00 6.50C56.00 19.40 80.00 40.40 80.00 62.00A30.00 30.00 0 0 1 20.00 62.00C20.00 40.40 44.00 19.40 50.00 6.50Z" fill="none" stroke="#142F28" stroke-width="7" stroke-linejoin="round"/><path d="M50.00 46.88C52.50 52.25 62.50 61.00 62.50 70.00A12.50 12.50 0 0 1 37.50 70.00C37.50 61.00 47.50 52.25 50.00 46.88Z" fill="#C4412B"/></svg></span>
     </figure>
   </div>
