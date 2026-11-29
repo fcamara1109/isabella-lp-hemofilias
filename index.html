@@ -79,8 +79,9 @@ a{color:var(--isabella-accent);text-underline-offset:.18em;text-decoration-thick
 .mt{background:linear-gradient(transparent 62%,var(--isabella-rosa) 62% 92%,transparent 92%);padding-inline:.04em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .hero-sub{font-size:1.3125rem;line-height:1.5;color:var(--isabella-ink-2);max-width:40ch}
 /* "Fica em paz" circulado a lapis (Felipe, 29/11/2026) */
-.paz{position:relative;font-weight:600;white-space:nowrap;margin-left:4px}
-.paz::after{content:"";position:absolute;left:-9px;right:-12px;top:-7px;bottom:-7px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%2060%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M24%2034%20C%2022%2010%2C%20170%202%2C%20192%2024%20C%20204%2046%2C%20130%2058%2C%2070%2055%20C%2022%2052%2C%200%2040%2C%2010%2024%20C%2018%2012%2C%2060%206%2C%20100%207%22%20fill%3D%22none%22%20stroke%3D%22rgb%28240%2C134%2C108%29%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E") no-repeat center/100% 100%;pointer-events:none}
+.sub-paz{display:block;margin-top:.6em}
+.paz{position:relative;z-index:0;font-weight:600;white-space:nowrap;margin-inline:6px 8px}
+.paz::after{content:"";position:absolute;z-index:-1;left:-12px;right:-11px;top:-9px;bottom:-9px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%2060%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M104%205%20C%20156%203%2C%20196%2013%2C%20195%2030%20C%20194%2048%2C%20146%2056%2C%2098%2055%20C%2048%2054%2C%205%2046%2C%205%2030%20C%205%2013%2C%2048%204%2C%20112%207%20C%20138%208%2C%20158%2011%2C%20172%2015%22%20fill%3D%22none%22%20stroke%3D%22rgb%28240%2C134%2C108%29%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E") no-repeat center/100% 100%;pointer-events:none}
 .hero-acao{display:grid;justify-items:start;gap:10px}
 .micro{font-size:1.0625rem;line-height:1.45;color:var(--isabella-ink-2)}
 .arco{position:relative;width:min(78%,300px);margin-inline:auto;aspect-ratio:4/5}
@@ -207,7 +208,9 @@ a{color:var(--isabella-accent);text-underline-offset:.18em;text-decoration-thick
   .hero{display:flex;flex-direction:column;justify-content:flex-end;min-height:calc(100svh - 64px - 124px);padding:0 0 22px;background:var(--isabella-forest);overflow:hidden}
   .hero-grid{display:block}
   .hero .arco{position:absolute;inset:0;width:100%;height:100%;max-width:none;margin:0;aspect-ratio:auto}
-  .hero .arco img{border-radius:0;box-shadow:none;height:auto;aspect-ratio:auto;object-position:50% 0;animation:none}
+  .hero .arco{background:var(--isabella-forest)}
+  .hero .arco::before{content:"";position:absolute;inset:-30px;background:url(fotos/isabella-calma-inteira.jpg) 50% 0/cover;filter:blur(22px) brightness(.85)}
+  .hero .arco img{position:relative;display:block;width:80%;margin:-4px auto 0;border-radius:0;box-shadow:none;height:auto;aspect-ratio:auto;animation:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
   .hero .arco::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,58,48,0) 40%,rgba(23,58,48,.5) 100%)}
   .hero .txt::before{content:"";position:absolute;z-index:-1;left:-20px;right:-20px;top:-96px;bottom:-22px;background:linear-gradient(180deg,rgba(23,58,48,0) 0,rgba(23,58,48,.88) 84px,var(--isabella-forest) 140px)}
   .hero .selo{display:none}
@@ -465,7 +468,7 @@ section.sec:not(.final)::after{content:"";position:absolute;top:44px;left:calc(v
     <div class="txt">
       <p class="hero-id">CRM-MG 73.571 · RQE 71.765</p>
       <h2 class="hero-titulo">Te ajudo com seu <span class="mt">sangue alterado</span>.</h2>
-      <p class="hero-sub">Ferro baixo, sangue ralo demais, trombose ou sintomas sem explicação. <span class="paz">Fica em paz</span>: investigo com você e a gente acha junto o melhor cuidado.</p>
+      <p class="hero-sub">Ferro baixo, sangue ralo demais, trombose ou sintomas sem explicação. <span class="sub-paz"><span class="paz">Fica em paz:</span> investigo com você e a gente acha junto o melhor cuidado.</span></p>
       <div class="hero-acao">
         <button class="btn" type="button" data-wa data-sticky-alvo>Falar pelo WhatsApp <svg class="seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button>
         <noscript><a class="btn" href="https://wa.me/5538999865405?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20queria%20marcar%20uma%20consulta%20com%20a%20Dra.%20Isabella%20Gra%C3%A7a%20C%C3%A2mara%2C%20hematologista.">Falar pelo WhatsApp</a></noscript>
